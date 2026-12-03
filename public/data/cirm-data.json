@@ -2,12 +2,12 @@
   "summary": {
     "totalGrants": 92,
     "totalProjects": 1627,
-    "totalAmount": 4688334330,
+    "totalAmount": 4688384330,
     "activeProjects": 691,
-    "totalPapers": 807,
+    "totalPapers": 810,
     "activeGrants": 571
   },
-  "updateDate": "2026/11/27",
+  "updateDate": "2026/12/03",
   "grants": [
     {
       "id": 1,
@@ -169,7 +169,7 @@
       "grantType": "CLIN 1 (Late Stage Preclinical Projects)",
       "icocApproval": "2025-05-29",
       "totalAwards": 54,
-      "awardValue": 228027439,
+      "awardValue": 228077439,
       "awardStatus": "Active",
       "notes": null,
       "isNew": false
@@ -5592,9 +5592,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "TRAN1-12987",
@@ -6674,14 +6674,14 @@
       "grantTitle": "Plurocart: a novel stem cell-based implant for articular cartilage restoration",
       "diseaseFocus": "Bone or Cartilage Disease, Cartilage defect",
       "principalInvestigator": "University of Southern California",
-      "awardValue": 5949782,
+      "awardValue": 5999782,
       "icocApproval": "2021-10-19",
       "awardStatus": "Closed",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 5949782,
       "previousAwardStatus": null
     },
     {
@@ -8835,13 +8835,13 @@
       "principalInvestigator": "Fury, Brian – University of California, Davis",
       "awardValue": 1543522,
       "icocApproval": "2023-09-28",
-      "awardStatus": "Active",
+      "awardStatus": "Closed",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Active"
     },
     {
       "grantNumber": "INFR5-14756",
@@ -12065,13 +12065,13 @@
       "principalInvestigator": "Paul Bresge",
       "awardValue": 7935162,
       "icocApproval": "2026-09-24",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "CLIN2-20392",
@@ -12103,9 +12103,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "CLIN2-20416",
@@ -12116,13 +12116,13 @@
       "principalInvestigator": "Mark Bach",
       "awardValue": 7528875,
       "icocApproval": "2026-09-24",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "INFR8-20450",
@@ -27198,9 +27198,9 @@
       "awardStatus": "Active",
       "sortOrder": 1,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 8996477,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -41408,7 +41408,7 @@
       "title": "Spatial Engineering of Posterior Signaling Centers in Cerebral Organoids via Controlled Morphogen Exposure Within Hydrogels.",
       "researchTopic": "研究通过空间工程化水凝胶平台，结合块体光聚合、热交联与数字光处理(DLP)技术，构建含刚度控制分层的水凝胶，实现对脑皮层类器官后部信号中心的局域化诱导：将形态发生素定向递送至类器官一侧，选择性诱导暴露面的后部标记表达；并以荧光标记葡聚糖可视化递送时空动态，同时证明DLP可打印双形态发生素枢纽，在单个类器官内建立两个相反梯度。该平台实现类器官内细胞群体的系统性空间模式化，更忠实重现天然组织的空间组织与细胞多样性，为研究人类发育与疾病提供更高保真度模型。",
       "authors": "Jeong, Harrison C; Ozaki, Hajime; Tsai, Yuan-Chen; Nie, Caihao; Foust, Skylar R; Shiraiwa, Kaori; Zhuang, Ziye; Miller, Doyle; Noh, Matthew Jung Min; Dalal, Jiya Kinjal; Salem, Aya Galal; Vu, Christine Hien; Mohraz, Ali; Watanabe, Momoko; Ardoña, Herdeline Ann M;",
-      "publication": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "publication": "Advanced science",
       "publishedOnline": "2026-11-24",
       "manualUpdateDate": "2026-11-27",
       "grantNumber": "EDUC4-12822 (2021)/INFR6.2-15368 (2024)",
@@ -41425,7 +41425,7 @@
       "title": "Architecture-Dependent Aromatic Residue Interactions Drive Optoelectronic Activity in Peptide Coassemblies.",
       "researchTopic": "研究提出基于氟化的多肽类策略，以调控生物分子组装体中π单元的排布：通过促进芳烃/全氟芳烃单元共混及其呈递架构（对称vs非对称）的调节，系统研究芳香残基及其配对在季噻吩(4T)/苝二酰亚胺(PDI)供体-受体多肽共组装中的作用。分子动力学模拟显示非对称设计中4T与PDI核心更倾向共组装，含氟非对称设计更倾向形成H型排列；非对称F+F5共组装及退火后氟化对称组装表现出更好的光电流产生。该非经典芳香氨基酸设计为调控多肽模板化组装态及水可加工生物电子材料宏观性质提供了有效分子工程途径。",
       "authors": "Tang, Sheng Wei; Vlachou, Anastasia; Rohlmeier, Carly M; Yao, Ze-Fan; Mendoza, Zachari S; Kuang, Yuyao; Celt, Natalie; Dold, Kaitlyn G; Fishman, Dmitry A; Tamamis, Phanourios; Ardoña, Herdeline Ann M;",
-      "publication": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "publication": "Advanced science",
       "publishedOnline": "2026-11-22",
       "manualUpdateDate": "2026-11-27",
       "grantNumber": "EDUC4-12822 (2021)",
@@ -41435,6 +41435,54 @@
       "grantType": "Research Training Grant",
       "programType": "Education",
       "grantTitle": "CIRM Scholars Comprehensive Research Training Program",
+      "awardStatus": "Active"
+    },
+    {
+      "title": "Engineering innate immunity: CRISPR-Cas9 MPO knockout in hematopoietic stem cells abolishes chlorination and PMA-induced NET formation while preserving non-oxidative effector functions.",
+      "researchTopic": "研究利用CRISPR-Cas9在人造血干细胞(HSPC)中敲除髓过氧化物酶(MPO)基因并经体外分化生成MPO敲除中性粒细胞，系统评估其主要效应功能。结果显示MPO敲除不影响中性粒细胞弹性蛋白酶活性、fMLP诱导的脱颗粒、对大肠杆菌与金黄色葡萄球菌的吞噬以及超氧化物产生等非氧化性效应功能，但完全消除MPO依赖性氯化作用，并显著减少PMA诱导的中性粒细胞胞外陷阱(NET)释放。该策略有望持久减轻MPO驱动的炎症性组织损伤，需在相关疾病模型中开展进一步临床前评估。",
+      "authors": "Baron, Szilvia; Colamartino, Aurélien B L; Shapiro, Jenny; Schary, Yeshai; Garcia, Zulema Romero; Kohn, Donald B; Kahana, Anat; Elhasid, Ronit; Shukrun, Rachel;",
+      "publication": "Frontiers in immunology",
+      "publishedOnline": "2026-11-04",
+      "manualUpdateDate": "2026-12-03",
+      "grantNumber": "TRAN1-13345 (2022)",
+      "grantNumbers": [
+        "TRAN1-13345"
+      ],
+      "grantType": "Therapeutic Translational Research Projects",
+      "programType": "Translational",
+      "grantTitle": "Autologous MPO Knock-Out Hematopoietic Stem and Progenitor Cells for Pulmonary Arterial Hypertension",
+      "awardStatus": "Closed"
+    },
+    {
+      "title": "PARP1 hyperactivation: mechanisms and cellular consequences.",
+      "researchTopic": "综述阐释聚二磷酸腺苷核糖聚合酶1(PARP1)过度活化的机制及其细胞后果。PARP1作为关键DNA损伤感应器，通过合成聚ADP核糖(PAR)促进DNA修复；但PARP1过度激活时，过量PAR干扰RNA结合蛋白与RNA互作、损害RNA输出与剪接并促进异常核凝聚体形成，导致胞质mRNA耗竭、抑制蛋白合成，同时耗竭NAD+/ATP并诱导PARP1依赖性调节性细胞死亡(parthanatos)，与神经退行性疾病相关。研究指出烷基化、氧化应激、ATR抑制等基因毒性应激经碱基切除修复产生DNA断裂而触发PARP1过度激活。",
+      "authors": "Ortega, Pedro; Buisson, Rémi;",
+      "publication": "Biochemical Society transactions",
+      "publishedOnline": "2026-11-01",
+      "manualUpdateDate": "2026-12-03",
+      "grantNumber": "TG2-01152 (2009)",
+      "grantNumbers": [
+        "TG2-01152"
+      ],
+      "grantType": "TG2 (Research Training II)",
+      "programType": "Education",
+      "grantTitle": "UCI-CIRM Research Training Program II",
+      "awardStatus": "Closed"
+    },
+    {
+      "title": "Disruption of cell-type-specific molecular programs of striatal spiny projection neurons in autism.",
+      "researchTopic": "研究通过16p11.2缺失自闭症(ASD)小鼠模型的谱系示踪与人壳核单核多组学分析，发现纹状体D1基质小体棘状投射神经元(SPN)的转录改变集中于突触与能量代谢相关基因，星形胶质细胞的突触支持程序亦发生改变。基因调控网络分析鉴定EGR1和EGR3为关键调控因子，且在D1 SPN中活性降低；在人纹状体类器官中敲除EGR1或EGR3可产生部分重叠的转录变化。该研究确立纹状体为ASD分子汇聚位点，为解析皮层下机制提供了多组学资源。",
+      "authors": "Yuan, Guohua; Suresh, Varun; Wigdor, Emilie M; Hao, Yuhan; Sun, Fiona Y; Evans, Clements; Leonard, Rachel; Fukushima, Yasmin; Steyert, Marilyn R; Griffiths, Michael; Hennick, Kelsey M; Rohani, Narjes; Weiss, Jakob; Lassen, Frederik H; Schafer, Nicole; Dong, Shan; Palmer, Duncan S; Sanders, Stephan J; Nowakowski, Tomasz J;",
+      "publication": "Cell",
+      "publishedOnline": "2026-11-01",
+      "manualUpdateDate": "2026-12-03",
+      "grantNumber": "DISC0-14429 (2023)",
+      "grantNumbers": [
+        "DISC0-14429"
+      ],
+      "grantType": "Foundation – Discovery Stage Research Projects",
+      "programType": "Discovery",
+      "grantTitle": "Identifying roadblocks to neural stem cell transplantation into human tissues",
       "awardStatus": "Active"
     }
   ],
