@@ -2,12 +2,12 @@
   "summary": {
     "totalGrants": 92,
     "totalProjects": 1644,
-    "totalAmount": 4742696235,
+    "totalAmount": 4767696229,
     "activeProjects": 708,
     "totalPapers": 821,
     "activeGrants": 571
   },
-  "updateDate": "2026/12/14",
+  "updateDate": "2026/12/20",
   "grants": [
     {
       "id": 1,
@@ -246,7 +246,7 @@
       "grantType": "EDUC 4 (Research Training Grant)",
       "icocApproval": "2021-09-23",
       "totalAwards": 18,
-      "awardValue": 92769683,
+      "awardValue": 117769677,
       "awardStatus": "Active",
       "notes": null,
       "isNew": false
@@ -4928,9 +4928,9 @@
       "awardStatus": "Closed",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 2525000,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -7915,14 +7915,14 @@
       "grantTitle": "CIRM Scholars Comprehensive Research Training Program",
       "diseaseFocus": null,
       "principalInvestigator": "UC Irvine",
-      "awardValue": 5373742,
+      "awardValue": 10373741,
       "icocApproval": "2021-09-23",
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 5373742,
       "previousAwardStatus": null
     },
     {
@@ -7949,14 +7949,14 @@
       "grantTitle": "A Multidisciplinary Stem Cell Training Program at Sanford Burnham Prebys Institute, A Critical Component of the La Jolla Mesa Educational Network",
       "diseaseFocus": null,
       "principalInvestigator": "Sanford Burnham Prebys Medical Discovery Institute",
-      "awardValue": 5289413,
+      "awardValue": 10289413,
       "icocApproval": "2021-09-23",
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 5289413,
       "previousAwardStatus": null
     },
     {
@@ -8000,14 +8000,14 @@
       "grantTitle": "Interdisciplinary Stem Cell Training Grant at UCSD III",
       "diseaseFocus": null,
       "principalInvestigator": "UC San Diego",
-      "awardValue": 5366188,
+      "awardValue": 10366184,
       "icocApproval": "2021-09-23",
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 5366188,
       "previousAwardStatus": null
     },
     {
@@ -8102,14 +8102,14 @@
       "grantTitle": "CIRM Regenerative Medicine Research Training Program",
       "diseaseFocus": null,
       "principalInvestigator": "Gladstone Institutes, J. David",
-      "awardValue": 5373742,
+      "awardValue": 10373742,
       "icocApproval": "2021-09-23",
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 5373742,
       "previousAwardStatus": null
     },
     {
@@ -8136,14 +8136,14 @@
       "grantTitle": "Training Program Bridging Stem Cell Research with Clinical Applications in Regenerative Medicine",
       "diseaseFocus": null,
       "principalInvestigator": "University of Southern California",
-      "awardValue": 5373742,
+      "awardValue": 10373741,
       "icocApproval": "2021-09-23",
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 5373742,
       "previousAwardStatus": null
     },
     {
@@ -14887,13 +14887,13 @@
       "principalInvestigator": "Tomasz Nowakowski",
       "awardValue": 2500000,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-19807",
@@ -14921,13 +14921,13 @@
       "principalInvestigator": "James Bayrer",
       "awardValue": 2499999,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-19811",
@@ -15061,9 +15061,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "DISC5-19957",
@@ -15112,9 +15112,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "DISC5-20061",
@@ -15125,13 +15125,13 @@
       "principalInvestigator": "Dr. Samuel L Pfaff",
       "awardValue": 2499999,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-20068",
@@ -15159,13 +15159,13 @@
       "principalInvestigator": "Leonardo Morsut",
       "awardValue": 2216071,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-20172",
@@ -15196,9 +15196,9 @@
       "awardStatus": "Pre-Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 2499875,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -20738,9 +20738,9 @@
       "awardStatus": "Closed",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 2985894,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
