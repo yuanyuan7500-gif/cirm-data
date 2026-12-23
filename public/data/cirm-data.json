@@ -2,12 +2,12 @@
   "summary": {
     "totalGrants": 92,
     "totalProjects": 1644,
-    "totalAmount": 4767696229,
+    "totalAmount": 4767046860,
     "activeProjects": 708,
     "totalPapers": 821,
     "activeGrants": 571
   },
-  "updateDate": "2026/12/20",
+  "updateDate": "2026/12/23",
   "grants": [
     {
       "id": 1,
@@ -92,7 +92,7 @@
       "grantType": "DISC5 (Funding Opportunity Discovery Research)",
       "icocApproval": "2026-09-24",
       "totalAwards": 21,
-      "awardValue": 51642661,
+      "awardValue": 50993292,
       "awardStatus": "Active",
       "notes": null,
       "isNew": false
@@ -2528,13 +2528,13 @@
       "principalInvestigator": "UC Berkeley",
       "awardValue": 1809372,
       "icocApproval": "2023-01-26",
-      "awardStatus": "Active",
+      "awardStatus": "Closed",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Active"
     },
     {
       "grantNumber": "DISC2-14097",
@@ -2664,13 +2664,13 @@
       "principalInvestigator": "UC Berkeley",
       "awardValue": 2060244,
       "icocApproval": "2023-01-26",
-      "awardStatus": "Active",
+      "awardStatus": "Closed",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Active"
     },
     {
       "grantNumber": "DISC2-14041",
@@ -7920,9 +7920,9 @@
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 5373742,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -7954,9 +7954,9 @@
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 5289413,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -8005,9 +8005,9 @@
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 5366188,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -8107,9 +8107,9 @@
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 5373742,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -8141,9 +8141,9 @@
       "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": true,
+      "showValueChange": false,
       "showStatusChange": false,
-      "previousAwardValue": 5373742,
+      "previousAwardValue": null,
       "previousAwardStatus": null
     },
     {
@@ -14868,14 +14868,14 @@
       "grantTitle": "Allelic Expression States as Determinants of Neurodevelopmental Disorder Risk",
       "diseaseFocus": null,
       "principalInvestigator": "Professor Alysson R Muotri",
-      "awardValue": 2500000,
+      "awardValue": 2227444,
       "icocApproval": "46289",
       "awardStatus": "Pre-Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 2500000,
       "previousAwardStatus": null
     },
     {
@@ -14891,9 +14891,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "DISC5-19807",
@@ -14925,9 +14925,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "DISC5-19811",
@@ -14938,13 +14938,13 @@
       "principalInvestigator": "Dr. Aya Barzelay Wollman",
       "awardValue": 2500000,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-19839",
@@ -15006,13 +15006,13 @@
       "principalInvestigator": "Joshua Morgan",
       "awardValue": 2499999,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-19908",
@@ -15038,14 +15038,14 @@
       "grantTitle": "Neurovascular control of follicle growth using  stem-cell derived ovary assembloids",
       "diseaseFocus": null,
       "principalInvestigator": "Dr Diana Jean Laird",
-      "awardValue": 2499997,
+      "awardValue": 2123184,
       "icocApproval": "46289",
       "awardStatus": "Pre-Active",
       "sortOrder": 0,
       "isNew": false,
-      "showValueChange": false,
+      "showValueChange": true,
       "showStatusChange": false,
-      "previousAwardValue": null,
+      "previousAwardValue": 2499997,
       "previousAwardStatus": null
     },
     {
@@ -15074,13 +15074,13 @@
       "principalInvestigator": "Dr. Magdalena Zernicka-Goetz",
       "awardValue": 2425796,
       "icocApproval": "46289",
-      "awardStatus": "Pre-Active",
+      "awardStatus": "Active",
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": false,
+      "showStatusChange": true,
       "previousAwardValue": null,
-      "previousAwardStatus": null
+      "previousAwardStatus": "Pre-Active"
     },
     {
       "grantNumber": "DISC5-19989",
@@ -15129,9 +15129,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "DISC5-20068",
@@ -15163,9 +15163,9 @@
       "sortOrder": 0,
       "isNew": false,
       "showValueChange": false,
-      "showStatusChange": true,
+      "showStatusChange": false,
       "previousAwardValue": null,
-      "previousAwardStatus": "Pre-Active"
+      "previousAwardStatus": null
     },
     {
       "grantNumber": "DISC5-20172",
